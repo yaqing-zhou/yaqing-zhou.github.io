@@ -1,7 +1,8 @@
 # Yaqing Zhou
 
 CMU M.S. (’26), focused on backend systems, data infrastructure, and security.  
-Email: yaqingz@andrew.cmu.edu • LinkedIn: https://www.linkedin.com/in/yaqing-zhou-559456261/
+Email: yaqingz@andrew.cmu.edu
+LinkedIn: https://www.linkedin.com/in/yaqing-zhou-559456261/
 
 ---
 
@@ -24,9 +25,11 @@ Email: yaqingz@andrew.cmu.edu • LinkedIn: https://www.linkedin.com/in/yaqing-z
 
 - Implemented core database components in C++: disk-based storage, LRU-K buffer pool, and concurrent B+Tree index.
 - Built a query execution engine (scans, joins, aggregation, joins, external sort, basic optimization rules).
-- Added snapshot-isolation MVCC with per-transaction undo logs, conflict detection, and GC; achieved Top-20 performance in course benchmarks.
+- Added snapshot-isolation MVCC with per-transaction undo logs, conflict detection, and GC; achieved Top-10/Top-20 performance in course benchmarks.
 
 ### 4. Security Projects & Labs
 
 - Completed CTF-style labs in crypto and web security (e.g., SHA-256 length extension, padding-oracle, SQLi/XSS/CSRF) in controlled environments.
-- Practiced secure coding and documented mitigations (parameterized queries, output encoding/CSP, CSRF tokens, secure cookie flags). 
+- Practiced secure coding and documented mitigations (parameterized queries, output encoding/CSP, CSRF tokens, secure cookie flags).
+- Took graduate-level security courses at CMU (Security in Networked Systems, Intro to Information Security, Secure Coding), focusing on threat modeling, network/protocol attacks, and building secure-by-design systems.
+- Solved a wide range of CTF challenges (stack/heap overflows, format-string bugs, integer and pointer vulnerabilities, canary bypasses, and blockchain exploits such as insecure randomness and reentrancy). 
